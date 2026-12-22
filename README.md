@@ -25,7 +25,7 @@ SENTINEL은 보안 진단 작업과 AI 기반 결과 분석을
 
 | 메인 화면 | 진단 관리 | 결과 분석 |
 |:---:|:---:|:---:|
-| 이미지 추가 예정 | 이미지 추가 예정 | 이미지 추가 예정 |
+| <img height="550" alt="스크린샷 2026-12-22 161831" src="https://github.com/user-attachments/assets/da0210d6-a5a8-4e3f-b3d8-2779aa79cc3f" /> | <img height="550" alt="스크린샷 2026-12-22 161904" src="https://github.com/user-attachments/assets/c42b4f38-53ff-4b7a-99af-50c80157884e" /> | <img height="550" alt="스크린샷 2026-12-22 162112" src="https://github.com/user-attachments/assets/af9eb861-a686-485c-9e50-fb993be9fcc8" /> |
 
 ## Key Features
 
