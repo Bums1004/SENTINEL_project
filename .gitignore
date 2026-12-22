@@ -1,0 +1,40 @@
+# API keys and environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Android
+.gradle/
+.kotlin/
+.idea/
+local.properties
+build/
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Runtime data
+.sentinel_client_maps/
+generated_reports/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Test results
+hermes_usage_test.json
+spider_results_*.json
+openapi_dump.json
+
+# OS
+.DS_Store
+Thumbs.db
+.git_backup/
